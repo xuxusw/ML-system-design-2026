@@ -1,0 +1,5 @@
+{
+  "max_age_hours": 24,
+  "event_types": ["view", "click", "purchase"],
+  "dedup_strategy": "first_correct"
+}

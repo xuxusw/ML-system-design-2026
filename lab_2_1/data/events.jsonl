@@ -1,0 +1,5 @@
+{"event_id": "evt-001", "timestamp": "2026-01-01T11:55:00Z", "user_id": 17, "item_id": 42, "event_type": "click"}
+{"event_id": "evt-002", "timestamp": "2026-01-01T10:00:00Z", "user_id": 5, "item_id": 7, "event_type": "view"}
+{"event_id": "evt-001", "timestamp": "2026-01-01T11:55:00Z", "user_id": 17, "item_id": 42, "event_type": "click"}
+{"event_id": "evt-003", "timestamp": "2026-01-01T11:00:00Z", "user_id": 0, "item_id": 5, "event_type": "purchase"}
+{"event_id": "evt-004", "timestamp": "2025-12-30T11:00:00Z", "user_id": 8, "item_id": 9, "event_type": "view"}
