@@ -1,18 +1,61 @@
 {
-  "processed": 1000,
-  "accepted": 813,
-  "quarantined": 187,
-  "rejected_share": 0.187,
-  "error_counts": {
-    "schema": 41,
-    "range": 93,
-    "uniqueness": 0,
-    "freshness": 53
+  "quality_gate_sample_run": {
+    "processed": 5,
+    "accepted": 2,
+    "quarantined": 3,
+    "rejected_share": 0.6,
+    "error_counts": {
+      "schema": 0,
+      "range": 1,
+      "uniqueness": 1,
+      "freshness": 1
+    },
+    "error_shares": {
+      "schema": 0.0,
+      "range": 0.2,
+      "uniqueness": 0.2,
+      "freshness": 0.2
+    }
   },
-  "error_shares": {
-    "schema": 0.041,
-    "range": 0.093,
-    "uniqueness": 0.0,
-    "freshness": 0.053
-  }
+  "experiment": "duplicate_tracking_list_vs_set",
+  "hypothesis": "set membership reduces duplicate-check time while preserving accepted count",
+  "changed_factor": "membership data structure only (list -> set)",
+  "code_version": "1.0.0",
+  "data_version": "synthetic-event-ids-v1",
+  "seed": 20260101,
+  "input_events": 5000,
+  "unique_event_ids": 4000,
+  "duplicate_share": 0.2,
+  "warmup_runs_per_variant": 1,
+  "measured_runs_per_variant": 5,
+  "environment": {
+    "python": "3.13.5",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "timer": "time.perf_counter"
+  },
+  "before_list": {
+    "runs_seconds": [
+      0.08732412699987435,
+      0.09044945699997697,
+      0.08749574000012217,
+      0.08843421099982152,
+      0.08656007500007945
+    ],
+    "median_seconds": 0.08749574000012217,
+    "median_events_per_second": 57145.63931904592
+  },
+  "after_set": {
+    "runs_seconds": [
+      0.0004992189999484253,
+      0.0002579720000994712,
+      0.0003410460001305182,
+      0.00025042099991878786,
+      0.0002541960000144172
+    ],
+    "median_seconds": 0.0002579720000994712,
+    "median_events_per_second": 19381948.421038155
+  },
+  "speedup_median": 339.1675839485865,
+  "correctness_preserved": true,
+  "decision": "Оставить set: проверка уникальности сохраняет результат и требует в среднем существенно меньше времени на данном наборе. Память на множество идентификаторов остается ограничением."
 }

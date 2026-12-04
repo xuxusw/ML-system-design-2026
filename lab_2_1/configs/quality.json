@@ -1,0 +1,5 @@
+{
+  "max_age_hours": 24,
+  "allow_extra_fields": true,
+  "duplicate_policy": "first_valid_event_id_per_run"
+}
