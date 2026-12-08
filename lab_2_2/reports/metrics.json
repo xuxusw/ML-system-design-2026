@@ -1,0 +1,37 @@
+{
+  "experiment_id": "lab-002-v1",
+  "code_version": "sha256:4a1e0ae18ff6f118fb27407ec401b528da922e690eb28780636f494ce2acc456",
+  "data_version": "synthetic-events-v1",
+  "seed": 42,
+  "environment": {
+    "python": "3.13.5",
+    "pandas": "3.1.2",
+    "event_count": 5000,
+    "accepted_events": 5000,
+    "late_dropped": 0,
+    "repeats": 7
+  },
+  "primary_metric": {
+    "name": "batch_runtime",
+    "value": 24.064,
+    "unit": "ms"
+  },
+  "batch_latency_ms": {
+    "p50": 24.064,
+    "p95": 26.57,
+    "p99": 26.57
+  },
+  "streaming_latency_ms": {
+    "p50": 1930.496,
+    "p95": 2098.062,
+    "p99": 2098.062
+  },
+  "guardrails": [
+    "batch and streaming results must match on the same accepted event set",
+    "no duplicate event may increase the count",
+    "invalid input must be observable as an exception and metric"
+  ],
+  "parity_check_passed": true,
+  "decision": "investigate",
+  "note": "Synthetic baseline micro-benchmark. No optimized variant or memory budget comparison was run; do not treat this as a production capacity claim."
+}

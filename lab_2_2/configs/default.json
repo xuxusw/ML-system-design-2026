@@ -1,0 +1,8 @@
+{
+  "window_seconds": 600,
+  "allowed_lateness_seconds": 60,
+  "window_boundary": "(as_of - window, as_of]",
+  "watermark": "max_event_time_seen - allowed_lateness",
+  "late_event_policy": "drop when event_time < watermark; accept equality",
+  "deduplication_key": "event_id"
+}
