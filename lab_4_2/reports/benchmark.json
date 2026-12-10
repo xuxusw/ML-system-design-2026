@@ -1,0 +1,75 @@
+{
+  "dataset": {
+    "items": 20000,
+    "queries": 300,
+    "dimension": 64,
+    "invalid_item_rows": 7,
+    "n_lists": 64,
+    "k": 10,
+    "seed": 0
+  },
+  "ivf": {
+    "fit_seconds": 0.820088,
+    "n_iter": 10,
+    "rows": [
+      {
+        "nprobe": 1,
+        "recall_at_k": 0.800333,
+        "ms_per_query": 0.119486,
+        "repeats": 5,
+        "aggregation": "arithmetic mean of 5 full-batch timings"
+      },
+      {
+        "nprobe": 2,
+        "recall_at_k": 0.853333,
+        "ms_per_query": 0.180672,
+        "repeats": 5,
+        "aggregation": "arithmetic mean of 5 full-batch timings"
+      },
+      {
+        "nprobe": 4,
+        "recall_at_k": 0.902,
+        "ms_per_query": 0.46717,
+        "repeats": 5,
+        "aggregation": "arithmetic mean of 5 full-batch timings"
+      },
+      {
+        "nprobe": 8,
+        "recall_at_k": 0.945333,
+        "ms_per_query": 1.039204,
+        "repeats": 5,
+        "aggregation": "arithmetic mean of 5 full-batch timings"
+      },
+      {
+        "nprobe": 16,
+        "recall_at_k": 0.974,
+        "ms_per_query": 2.070174,
+        "repeats": 5,
+        "aggregation": "arithmetic mean of 5 full-batch timings"
+      }
+    ]
+  },
+  "exact": {
+    "ms_per_query_mean_5_repeats": 3.793749,
+    "repeats": 5,
+    "aggregation": "arithmetic mean of 5 full-batch timings"
+  },
+  "dot_product": {
+    "top10_overlap_recall_vs_cosine": 0.269,
+    "interpretation": "raw dot product ranks by direction and vector magnitude; cosine removes magnitude by L2 normalization"
+  },
+  "vector_norms": {
+    "min": 0.0,
+    "median": 25.053356170654297,
+    "mean": 25.210275650024414,
+    "max": 54.20269775390625
+  },
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.5.5",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "processor": "Intel64 Family 6 Model 165 Stepping 2, GenuineIntel",
+    "cpu_count_visible": 12,
+    "timing": "perf_counter; 5 repetitions; full query batch; warm-up before timed batches; arithmetic mean; fit measured separately"
+  }
+}
