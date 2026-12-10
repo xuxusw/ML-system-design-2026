@@ -1,0 +1,78 @@
+{
+  "requests": 600,
+  "mismatched_requests": 88,
+  "mismatches_by_field": {
+    "category": 4,
+    "price_rub": 80,
+    "views_24h": 6,
+    "views_cat_24h": 2
+  },
+  "max_abs_error": {
+    "hour_cos": 0.0,
+    "hour_sin": 0.0,
+    "minutes_since_last_view": 2.789420250337571e-09,
+    "price_rub": 1455905.88
+  },
+  "examples": [
+    {
+      "request_id": "r0012",
+      "field": "price_rub",
+      "offline": 11612.16,
+      "online": 1161216.0
+    },
+    {
+      "request_id": "r0016",
+      "field": "price_rub",
+      "offline": 7059.55,
+      "online": 705955.0
+    },
+    {
+      "request_id": "r0023",
+      "field": "price_rub",
+      "offline": 7378.11,
+      "online": 737811.0
+    },
+    {
+      "request_id": "r0040",
+      "field": "price_rub",
+      "offline": 7763.19,
+      "online": 776319.0
+    },
+    {
+      "request_id": "r0045",
+      "field": "price_rub",
+      "offline": 10955.11,
+      "online": 1095511.0
+    },
+    {
+      "request_id": "r0069",
+      "field": "price_rub",
+      "offline": 10637.86,
+      "online": 1063786.0
+    },
+    {
+      "request_id": "r0070",
+      "field": "price_rub",
+      "offline": 4881.94,
+      "online": 488193.99999999994
+    },
+    {
+      "request_id": "r0081",
+      "field": "price_rub",
+      "offline": 13560.61,
+      "online": 1356061.0
+    },
+    {
+      "request_id": "r0085",
+      "field": "price_rub",
+      "offline": 7681.96,
+      "online": 768196.0
+    },
+    {
+      "request_id": "r0099",
+      "field": "category",
+      "offline": "OTHER",
+      "online": "термоноски"
+    }
+  ]
+}
